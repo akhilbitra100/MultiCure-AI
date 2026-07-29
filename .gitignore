@@ -1,0 +1,10 @@
+﻿__pycache__/
+*.py[cod]
+*.pyo
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+*.onnx
+.ipynb_checkpoints/
